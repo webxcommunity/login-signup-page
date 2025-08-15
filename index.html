@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Sign Up Project</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="auth-container">
+
+
+        <div class="form-toggle">
+            <button id="showLogin" class="active">Login</button>
+            <button id="showSignup">Sign Up</button>
+        </div>
+
+        
+        <form id="loginForm" class="auth-form active">
+            <h2>Login</h2>
+            <div class="form-group">
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group password-group">
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" placeholder="Enter password" required>
+                <span class="toggle-password" data-target="loginPassword">&#128065;</span>
+            </div>
+
+            <button type="submit">Log In</button>
+            <p class="switch-text">
+                Don't have an account? <a href="#" id="switchToSignup">Sign Up</a>
+            </p>
+        </form>
+
+    
+        <form id="signupForm" class="auth-form">
+            <h2>Create Account</h2>
+            <div class="form-group">
+                <label for="signupName">Full Name</label>
+                <input type="text" id="signupName" placeholder="John Doe" required>
+            </div>
+
+            <div class="form-group">
+                <label for="signupEmail">Email</label>
+                <input type="email" id="signupEmail" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group password-group">
+                <label for="signupPassword">Password</label>
+                <input type="password" id="signupPassword" placeholder="Enter password" required>
+                <span class="toggle-password" data-target="signupPassword">&#128065;</span>
+                <div class="password-strength" id="password-strength"></div>
+            </div>
+
+            <div class="form-group password-group">
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" placeholder="Re-enter password" required>
+                <span class="toggle-password" data-target="confirmPassword">&#128065;</span>
+            </div>
+
+            <button type="submit">Sign Up</button>
+            <p class="switch-text">
+                Already have an account? <a href="#" id="switchToLogin">Login</a>
+            </p>
+        </form>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

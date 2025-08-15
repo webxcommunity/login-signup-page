@@ -1,0 +1,58 @@
+Login & Sign Up Page
+
+A modern, responsive, and interactive login and sign-up page built with HTML, CSS, and JavaScript, featuring:
+
+Smooth form sliding animation between login and sign-up
+
+Password toggle visibility
+
+Password strength indicator
+
+Responsive design for mobile and desktop
+
+
+project-folder/
+│
+├── index.html
+├── css/
+│   └── style.css
+└── js/
+    └── script.js
+
+
+Features
+
+Form Toggle – Switch between login and sign-up forms smoothly
+
+Password Visibility Toggle – Click the eye icon to show/hide passwords
+
+Password Strength Indicator – Shows weak, medium, or strong passwords visually
+
+Form Validation – Checks if passwords match on sign-up
+
+Responsive Design – Works on both desktop and mobile screens
+
+
+How to Run
+
+Clone or download the repository
+
+Open index.html in your browser
+
+Interact with the login and sign-up forms
+
+No backend required – all functionality is front-end only
+
+
+Customization
+
+Change colors, fonts, and styling in css/style.css
+
+Update password rules or add more validations in js/script.js
+
+Connect to a backend later for real authentication
+
+
+License
+
+This project is free to use and modify.
